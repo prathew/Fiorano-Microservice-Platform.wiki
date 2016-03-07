@@ -1,3 +1,5 @@
 Welcome to the Fiorano Microservice Platform wiki!
 
-Watch this space for updates on the project. Mail to opensource@fiorano.com to know more.
+Refer the topics listed in the Sidebar to know more and mail to opensource@fiorano.com to know further.
+
+Keep watching this space for updates on the project.
