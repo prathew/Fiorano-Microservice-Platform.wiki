@@ -1,4 +1,4 @@
 ####Overview
 * [[Fiorano Microservice Deployment Pack]]
-#####[[Quick Start Guide]]
-#####[[Installation]]
+* [[Quick Start Guide]]
+* [[Installation]]
